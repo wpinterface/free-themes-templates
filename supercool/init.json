@@ -7,7 +7,13 @@
                 "preview_url": "https://demo-preview.wpinterface.com/supercool/"
             }
         ],
-        "pro": []
+        "pro": [
+            {
+                "import_name": "SuperCool Pro",
+                "import_path": "v2",
+                "preview_url": "https://demo-preview.wpinterface.com/supercool-pro/"
+            }
+        ]
     },
     "plugins": []
 }
