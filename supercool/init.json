@@ -1,0 +1,13 @@
+{
+    "import_files": {
+        "free": [
+            {
+                "import_name": "SuperCool",
+                "import_path": "v1",
+                "preview_url": "https://demo-preview.wpinterface.com/supercool/"
+            }
+        ],
+        "pro": []
+    },
+    "plugins": []
+}
